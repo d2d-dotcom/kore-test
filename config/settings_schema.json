@@ -1,0 +1,26 @@
+
+[
+  {
+    "name": "theme_info",
+    "theme_name": "KoreLights Mockup Theme",
+    "theme_version": "2.0.0",
+    "theme_author": "KoreLights",
+    "theme_documentation_url": "https://www.korelights.com",
+    "theme_support_url": "https://www.korelights.com/contact"
+  },
+  {
+    "name": "Mockup Landing Page",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Mockup Generator Settings"
+      },
+      {
+        "type": "url",
+        "id": "mockup_app_url",
+        "label": "Mockup App URL",
+        "info": "Enter the full URL for the external mockup generator app to be embedded in the iframe."
+      }
+    ]
+  }
+]

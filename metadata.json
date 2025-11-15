@@ -1,0 +1,7 @@
+{
+  "name": "KoreLights Glowline Mockup",
+  "description": "A conversion-focused landing page for KoreLights in Southeast Idaho, allowing users to request a free, custom mockup of permanent outdoor LED lighting by uploading a photo of their home.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

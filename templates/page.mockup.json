@@ -1,0 +1,13 @@
+
+{
+  "sections": {
+    "main": {
+      "type": "landing-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ],
+  "layout": "theme"
+}
